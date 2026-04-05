@@ -1,0 +1,39 @@
+@import "tailwindcss";
+
+/* =========================
+   🎨 DESIGN SYSTEM
+========================= */
+
+@layer components {
+  .btn {
+    @apply inline-flex items-center justify-center rounded-xl px-4 py-2 text-sm font-medium transition-all duration-200;
+  }
+
+  .btn-primary {
+    @apply inline-flex items-center justify-center rounded-xl px-4 py-2 text-sm font-medium 
+    bg-black text-white hover:bg-gray-800 
+    dark:bg-white dark:text-black dark:hover:bg-gray-200;
+  }
+
+  .btn-secondary {
+    @apply inline-flex items-center justify-center rounded-xl px-4 py-2 text-sm font-medium 
+    border border-gray-300 hover:bg-gray-100 
+    dark:border-gray-700 dark:hover:bg-gray-800;
+  }
+
+  .input {
+    @apply w-full rounded-xl border border-gray-300 bg-white px-3 py-2 text-sm outline-none 
+    focus:ring-2 focus:ring-black 
+    dark:border-gray-700 dark:bg-gray-900 dark:text-white;
+  }
+
+  .card {
+    @apply rounded-2xl border border-gray-200 bg-white shadow-sm 
+    dark:border-gray-800 dark:bg-gray-900;
+  }
+
+  .badge {
+    @apply rounded-full bg-gray-100 px-2 py-1 text-xs font-medium 
+    dark:bg-gray-800;
+  }
+}
